@@ -1,0 +1,249 @@
+{
+ "barang": [
+  {
+   "id": "es_teh",
+   "nama": "Es teh",
+   "img": "es_teh",
+   "modal": 1500,
+   "jual": 3000,
+   "laku": 12,
+   "cuaca": {
+    "panas": 1.6,
+    "hujan": 0.4
+   },
+   "basi": true
+  },
+  {
+   "id": "gorengan",
+   "nama": "Gorengan",
+   "img": "udang",
+   "modal": 800,
+   "jual": 1500,
+   "laku": 14,
+   "cuaca": {
+    "hujan": 1.6,
+    "panas": 0.8
+   },
+   "basi": true
+  },
+  {
+   "id": "roti",
+   "nama": "Roti",
+   "img": "roti",
+   "modal": 2500,
+   "jual": 4000,
+   "laku": 8
+  },
+  {
+   "id": "permen",
+   "nama": "Permen",
+   "img": "permen",
+   "modal": 300,
+   "jual": 500,
+   "laku": 18
+  },
+  {
+   "id": "mi",
+   "nama": "Mi instan",
+   "img": "mi",
+   "modal": 2800,
+   "jual": 3500,
+   "laku": 7,
+   "cuaca": {
+    "hujan": 1.5
+   }
+  },
+  {
+   "id": "es_krim",
+   "nama": "Es krim",
+   "img": "es_krim",
+   "modal": 3000,
+   "jual": 5000,
+   "laku": 7,
+   "cuaca": {
+    "panas": 1.8,
+    "hujan": 0.3
+   }
+  },
+  {
+   "id": "kopi",
+   "nama": "Kopi sachet",
+   "img": "kopi",
+   "modal": 1200,
+   "jual": 2000,
+   "laku": 8,
+   "cuaca": {
+    "hujan": 1.4
+   }
+  },
+  {
+   "id": "pensil",
+   "nama": "Pensil",
+   "img": "pensil",
+   "modal": 1500,
+   "jual": 2500,
+   "laku": 4
+  },
+  {
+   "id": "buku",
+   "nama": "Buku tulis",
+   "img": "buku_tulis",
+   "modal": 3500,
+   "jual": 5000,
+   "laku": 3
+  }
+ ],
+ "level": [
+  {
+   "judul": "Minggu 1: buka warung",
+   "hari": 3,
+   "modal": 50000,
+   "target": 12000,
+   "barang": [
+    "es_teh",
+    "roti",
+    "permen"
+   ],
+   "pesan": "Belanja secukupnya. Es teh tidak tahan lama!"
+  },
+  {
+   "judul": "Minggu 2: musim hujan",
+   "hari": 4,
+   "modal": 60000,
+   "target": 18000,
+   "barang": [
+    "es_teh",
+    "gorengan",
+    "roti",
+    "permen"
+   ]
+  },
+  {
+   "judul": "Minggu 3: tambah menu",
+   "hari": 5,
+   "modal": 70000,
+   "target": 26000,
+   "barang": [
+    "es_teh",
+    "gorengan",
+    "mi",
+    "permen",
+    "kopi"
+   ]
+  },
+  {
+   "judul": "Bos: Minggu 17-an",
+   "bos": true,
+   "hari": 5,
+   "modal": 80000,
+   "target": 40000,
+   "barang": [
+    "es_teh",
+    "gorengan",
+    "es_krim",
+    "permen",
+    "roti"
+   ],
+   "acara": [
+    {
+     "hari": 3,
+     "teks": "Lomba 17-an di lapangan! Pembeli dua kali lipat.",
+     "kali": 2
+    },
+    {
+     "hari": 5,
+     "teks": "Panggung hiburan malam: es krim & es teh laris.",
+     "kali": 1.8,
+     "barang": [
+      "es_krim",
+      "es_teh"
+     ]
+    }
+   ]
+  },
+  {
+   "judul": "Minggu 5: tahun ajaran baru",
+   "hari": 5,
+   "modal": 90000,
+   "target": 38000,
+   "barang": [
+    "pensil",
+    "buku",
+    "roti",
+    "es_teh",
+    "permen"
+   ],
+   "acara": [
+    {
+     "hari": 1,
+     "teks": "Hari pertama sekolah! Alat tulis dicari.",
+     "kali": 2.5,
+     "barang": [
+      "pensil",
+      "buku"
+     ]
+    }
+   ]
+  },
+  {
+   "judul": "Minggu 6: pesaing baru",
+   "hari": 6,
+   "modal": 100000,
+   "target": 42000,
+   "barang": [
+    "es_teh",
+    "gorengan",
+    "mi",
+    "kopi",
+    "es_krim",
+    "roti"
+   ],
+   "acara": [
+    {
+     "hari": 2,
+     "teks": "Warung sebelah diskon. Pembeli berkurang.",
+     "kali": 0.6
+    },
+    {
+     "hari": 4,
+     "teks": "Warung sebelah tutup. Pembeli bertambah!",
+     "kali": 1.6
+    }
+   ]
+  },
+  {
+   "judul": "Bos: Juragan sejati",
+   "bos": true,
+   "hari": 7,
+   "modal": 120000,
+   "target": 65000,
+   "barang": [
+    "es_teh",
+    "gorengan",
+    "roti",
+    "permen",
+    "mi",
+    "es_krim",
+    "kopi",
+    "pensil",
+    "buku"
+   ],
+   "acara": [
+    {
+     "hari": 3,
+     "teks": "Arisan ibu-ibu di kos! Kopi & gorengan laris.",
+     "kali": 2,
+     "barang": [
+      "kopi",
+      "gorengan"
+     ]
+    },
+    {
+     "hari": 6,
+     "teks": "Libur panjang, kos sepi.",
+     "kali": 0.5
+    }
+   ]
+  }
+ ]
+}

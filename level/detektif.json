@@ -1,0 +1,459 @@
+{
+ "level": [
+  {
+   "judul": "Kue Cokelat yang Hilang",
+   "cerita": "Bu Sigap membuat kue cokelat untuk arisan dan meletakkannya di meja dapur.\nSetelah tidur siang, kuenya tinggal sepotong! Siapa yang memakannya?",
+   "tkp": [
+    {
+     "ikon": "kue_tart",
+     "nama": "Piring kue",
+     "petunjuk": "Di piring ada bekas jari kecil berlumur cokelat. Jarinya kecil sekali, seperti jari anak-anak."
+    },
+    {
+     "ikon": "jejak_kaki",
+     "nama": "Lantai dapur",
+     "petunjuk": "Ada jejak kaki kecil tanpa sandal dari dapur menuju kamar anak-anak."
+    },
+    {
+     "ikon": "kasur",
+     "nama": "Bantal Pipit",
+     "petunjuk": "Ada remah-remah cokelat di bantal Pipit."
+    },
+    {
+     "ikon": "kursi",
+     "nama": "Kursi dapur",
+     "biasa": "Kursinya bersih, tidak ada apa-apa."
+    },
+    {
+     "ikon": "jendela2",
+     "nama": "Jendela",
+     "biasa": "Jendela tertutup rapat."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "dodo",
+     "kata": "Aku main game di kamar sejak siang. Pakai headphone, jadi tidak dengar apa-apa."
+    },
+    {
+     "id": "pipit",
+     "kata": "Aku... aku tidur siang dari tadi! Sungguh!"
+    },
+    {
+     "id": "tata",
+     "kata": "Aku ke warung bersama Bu Tagih. Baru pulang."
+    }
+   ],
+   "pelaku": "pipit",
+   "penjelasan": "Jejak kaki dan bekas jari kecil menunjukkan pelakunya anak kecil. Remah cokelat di bantal Pipit membuktikan ia makan kue sambil 'tidur siang'. Pipit akhirnya mengaku dan minta maaf ke Bu Sigap."
+  },
+  {
+   "judul": "Jemuran Jatuh",
+   "cerita": "Baju-baju di jemuran Bu Tagih jatuh ke tanah dan jadi kotor.\nTali jemurannya tidak putus. Apa yang terjadi?",
+   "tkp": [
+    {
+     "ikon": "bola",
+     "nama": "Dekat jemuran",
+     "petunjuk": "Ada bola sepak bertuliskan huruf D di dekat jemuran."
+    },
+    {
+     "ikon": "jejak_kaki",
+     "nama": "Tanah becek",
+     "petunjuk": "Ada jejak sepatu bola berlumpur. Sepatu bola hanya dipakai satu anak di kos ini."
+    },
+    {
+     "ikon": "kaos",
+     "nama": "Baju di tanah",
+     "petunjuk": "Baju-baju jatuh bersama kaitnya. Sepertinya ada yang menabrak tali jemuran dengan keras."
+    },
+    {
+     "ikon": "ember",
+     "nama": "Ember cucian",
+     "biasa": "Embernya kosong."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "dodo",
+     "kata": "Aku main bola di lapangan, kok. Bukan di halaman."
+    },
+    {
+     "id": "pak_irit",
+     "kata": "Aku tidur siang. Tapi tadi sempat dengar bunyi DUK yang keras sekali."
+    },
+    {
+     "id": "mbah_kapan",
+     "kata": "Mbah sedang menyulam di teras. Kapan jemurannya jatuh, ya?"
+    }
+   ],
+   "pelaku": "dodo",
+   "penjelasan": "Bola berhuruf D dan jejak sepatu bola menunjukkan Dodo bermain bola di halaman, bukan di lapangan. Bunyi DUK yang didengar Pak Irit adalah bola yang mengenai tali jemuran. Dodo tidak sengaja, lalu membantu mencuci ulang baju-baju itu."
+  },
+  {
+   "judul": "Lampu Teras Selalu Mati",
+   "cerita": "Setiap malam lampu teras kos selalu mati, padahal bohlamnya baru.\nWarga jadi takut lewat teras yang gelap. Siapa yang mematikannya?",
+   "tkp": [
+    {
+     "ikon": "lampu",
+     "nama": "Bohlam teras",
+     "petunjuk": "Bohlamnya masih bagus. Lampu menyala lagi kalau saklarnya dinyalakan."
+    },
+    {
+     "ikon": "catatan",
+     "nama": "Saklar lampu",
+     "petunjuk": "Di saklar tertempel kertas: 'Hemat listrik = hemat uang!'"
+    },
+    {
+     "ikon": "buku_catatan",
+     "nama": "Buku di ruang tamu",
+     "petunjuk": "Ada buku catatan pengeluaran dengan tulisan tangan yang sama persis dengan kertas di saklar. Di sampulnya tertulis 'Milik P. Irit'."
+    },
+    {
+     "ikon": "tv",
+     "nama": "Televisi",
+     "biasa": "Televisi mati, kabelnya tercabut rapi."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "pak_irit",
+     "kata": "Aku tidak tahu apa-apa soal lampu. Tapi, kan, uang listriknya bisa ditabung..."
+    },
+    {
+     "id": "bu_tagih",
+     "kata": "Tagihan listrik memang turun, tapi teras jadi gelap dan berbahaya."
+    },
+    {
+     "id": "tata",
+     "kata": "Aku sempat tersandung di teras semalam."
+    }
+   ],
+   "pelaku": "pak_irit",
+   "penjelasan": "Tulisan di saklar sama dengan tulisan di buku catatan milik Pak Irit. Pak Irit ingin berhemat, tapi lampu teras penting untuk keselamatan. Akhirnya warga sepakat memasang lampu hemat energi."
+  },
+  {
+   "judul": "Pesan Misterius di Papan",
+   "cerita": "Pagi ini, papan pengumuman kos penuh tulisan kapur: 'KAPAN RAPAT? KAPAN? KAPAN?'\nSiapa yang menulisnya?",
+   "tkp": [
+    {
+     "ikon": "papan",
+     "nama": "Papan pengumuman",
+     "petunjuk": "Tulisannya ada di bagian bawah papan dan agak bergelombang, seperti ditulis oleh orang yang tangannya gemetar."
+    },
+    {
+     "ikon": "kursi",
+     "nama": "Kursi goyang",
+     "petunjuk": "Di dekat papan ada kursi goyang. Di kursinya ada serbuk kapur putih."
+    },
+    {
+     "ikon": "kotak",
+     "nama": "Kotak kapur",
+     "petunjuk": "Kotak kapur diambil dari laci yang hanya dipakai Mbah untuk menandai kain sulaman."
+    },
+    {
+     "ikon": "jam_weker",
+     "nama": "Jam dinding",
+     "biasa": "Jamnya berdetak normal."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "mbah_kapan",
+     "kata": "Mbah cuma mau tahu, kapan rapat RT-nya? Sudah lama tidak ada rapat."
+    },
+    {
+     "id": "dodo",
+     "kata": "Bukan aku! Tulisanku jauh lebih jelek."
+    },
+    {
+     "id": "pipit",
+     "kata": "Aku belum bisa menulis serapi itu."
+    }
+   ],
+   "pelaku": "mbah_kapan",
+   "penjelasan": "Tulisannya rendah dan bergelombang, ada serbuk kapur di kursi goyang, dan kapurnya kapur jahit milik Mbah. Mbah hanya ingin rapat RT segera diadakan. Pak RT pun menjadwalkan rapat minggu ini."
+  },
+  {
+   "judul": "Buku Tagihan Berpindah",
+   "bos": true,
+   "cerita": "Buku tagihan Bu Tagih hilang dari mejanya. Esoknya buku itu ada lagi, tapi di dalamnya ada coretan hitungan baru.\nSiapa yang meminjamnya diam-diam?",
+   "tkp": [
+    {
+     "ikon": "buku_catatan",
+     "nama": "Buku tagihan",
+     "petunjuk": "Di halaman terakhir ada hitungan ulang yang sangat rapi dengan tinta hijau. Ada catatan: 'Jumlah bulan lalu salah Rp5.000'."
+    },
+    {
+     "ikon": "pensil",
+     "nama": "Meja belajar lantai 2",
+     "petunjuk": "Di meja belajar lantai 2 ada pena bertinta hijau dan kalkulator."
+    },
+    {
+     "ikon": "kacamata",
+     "nama": "Lantai lorong",
+     "petunjuk": "Ada bingkai kacamata bulat yang tertinggal di dekat meja Bu Tagih."
+    },
+    {
+     "ikon": "pot",
+     "nama": "Pot bunga",
+     "biasa": "Hanya pot bunga biasa."
+    },
+    {
+     "ikon": "kalender",
+     "nama": "Kalender",
+     "biasa": "Tanggal hari ini dilingkari: 'bayar kos'."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "tata",
+     "kata": "Aku suka berhitung. Tapi aku tidak mengambil apa pun, kok."
+    },
+    {
+     "id": "dodo",
+     "kata": "Buku tagihan? Aku malah takut lihat buku itu."
+    },
+    {
+     "id": "pak_irit",
+     "kata": "Aku memang mau cek tagihanku, tapi belum sempat."
+    },
+    {
+     "id": "bu_tagih",
+     "kata": "Bukunya kembali, dan ternyata hitunganku memang salah!"
+    }
+   ],
+   "pelaku": "tata",
+   "minimal": 3,
+   "penjelasan": "Tinta hijau, kalkulator di lantai 2, dan kacamata bulat semuanya mengarah ke Tata. Tata meminjam buku itu untuk memeriksa hitungan, dan menemukan kesalahan Rp5.000. Niatnya baik, tapi meminjam tanpa izin tetap tidak boleh. Tata pun meminta maaf."
+  },
+  {
+   "judul": "Ikan Asin Raib",
+   "cerita": "Ikan asin yang dijemur di atap hilang semua! Warga curiga ada kucing liar.\nTapi Pak RT kucing detektif, bukan pencuri. Siapa pelakunya?",
+   "tkp": [
+    {
+     "ikon": "wajan",
+     "nama": "Dapur",
+     "petunjuk": "Wajan masih hangat dan baunya ikan goreng."
+    },
+    {
+     "ikon": "catatan",
+     "nama": "Kertas di kulkas",
+     "petunjuk": "Ada catatan menu: 'Makan malam: ikan asin sambal + nasi hangat'."
+    },
+    {
+     "ikon": "jejak_kaki",
+     "nama": "Tangga ke atap",
+     "petunjuk": "Ada jejak sandal jepit dewasa menuju atap. Tidak ada jejak kaki kucing."
+    },
+    {
+     "ikon": "kucing",
+     "nama": "Kucing liar",
+     "biasa": "Kucing liar sedang tidur di pagar. Mulutnya tidak bau ikan."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "bu_sigap",
+     "kata": "Aduh, aku sibuk masak dari sore. Makan malam sebentar lagi siap!"
+    },
+    {
+     "id": "pak_irit",
+     "kata": "Aku baru pulang kerja."
+    },
+    {
+     "id": "pipit",
+     "kata": "Aku lihat kucing di pagar, tapi kucingnya tidur terus."
+    }
+   ],
+   "pelaku": "bu_sigap",
+   "penjelasan": "Tidak ada jejak kucing, hanya jejak sandal orang dewasa. Wajan hangat dan catatan menu membuktikan Bu Sigap mengambil ikan asin untuk dimasak. Ia lupa memberi tahu, jadi semua mengira ikannya dicuri."
+  },
+  {
+   "judul": "Wi-Fi Lemot",
+   "cerita": "Sejak kemarin internet kos sangat lambat. Tata tidak bisa mengirim tugas sekolah.\nPasti ada yang memakai internet berlebihan. Siapa?",
+   "tkp": [
+    {
+     "ikon": "laptop",
+     "nama": "Laptop di kamar atas",
+     "petunjuk": "Layarnya menampilkan: 'Mengunduh game... 98%'. Ukurannya 60 GB!"
+    },
+    {
+     "ikon": "kotak",
+     "nama": "Kardus kosong",
+     "petunjuk": "Ada kardus stik game baru dengan nota tertanggal kemarin."
+    },
+    {
+     "ikon": "radio",
+     "nama": "Router Wi-Fi",
+     "petunjuk": "Lampu router berkedip sangat cepat, dan kabelnya diarahkan ke kamar atas."
+    },
+    {
+     "ikon": "tv",
+     "nama": "TV ruang tamu",
+     "biasa": "TV mati sejak pagi."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "dodo",
+     "kata": "Aku cuma main sebentar, kok. Paling... sepuluh jam."
+    },
+    {
+     "id": "bu_tagih",
+     "kata": "Aku cuma pakai internet buat menelepon anakku."
+    },
+    {
+     "id": "mbah_kapan",
+     "kata": "Wi-Fi itu apa? Kapan Mbah pakai?"
+    }
+   ],
+   "pelaku": "dodo",
+   "penjelasan": "Unduhan game 60 GB, kardus stik game baru, dan router yang diarahkan ke kamar atas, semuanya milik Dodo. Dodo lalu menjadwalkan unduhan di tengah malam supaya tidak mengganggu yang lain."
+  },
+  {
+   "judul": "Tanaman Layu",
+   "cerita": "Tanaman Bu Tagih layu semua, padahal ada yang rajin menyiramnya setiap hari.\nKenapa bisa layu?",
+   "tkp": [
+    {
+     "ikon": "ember",
+     "nama": "Ember dekat pot",
+     "petunjuk": "Ember berisi air yang berbusa dan berbau sabun cuci."
+    },
+    {
+     "ikon": "catatan",
+     "nama": "Kertas di ember",
+     "petunjuk": "Ada tulisan: 'Air bekas cucian jangan dibuang! Hemat air!'"
+    },
+    {
+     "ikon": "sabun",
+     "nama": "Kamar mandi",
+     "petunjuk": "Sabun cuci dipakai sampai habis kemarin."
+    },
+    {
+     "ikon": "daun",
+     "nama": "Daun tanaman",
+     "petunjuk": "Daun-daunnya bernoda putih seperti bekas busa."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "pak_irit",
+     "kata": "Aku menyiram tanaman pakai air bekas cucian. Supaya hemat air, kan bagus?"
+    },
+    {
+     "id": "bu_sigap",
+     "kata": "Aku menyiram pakai air keran, tapi cuma hari Minggu."
+    },
+    {
+     "id": "pipit",
+     "kata": "Aku tidak pernah menyiram tanaman."
+    }
+   ],
+   "pelaku": "pak_irit",
+   "penjelasan": "Air sabun di ember, tulisan 'hemat air' ala Pak Irit, dan bekas busa di daun. Hemat air itu baik, tapi air sabun bisa merusak tanaman. Sekarang Pak Irit menyiram dengan air bekas cucian beras yang aman untuk tanaman."
+  },
+  {
+   "judul": "Uang Kas Kurang Rp10.000",
+   "cerita": "Tata menghitung uang kas kos, dan uangnya kurang Rp10.000 dari catatan.\nApakah ada yang mengambilnya?",
+   "tkp": [
+    {
+     "ikon": "sapu",
+     "nama": "Sapu baru",
+     "petunjuk": "Di gudang ada sapu baru dengan label harga Rp10.000."
+    },
+    {
+     "ikon": "catatan",
+     "nama": "Struk belanja",
+     "petunjuk": "Ada struk toko di saku daster yang tergantung di kamar Bu Tagih: 'Sapu ijuk, Rp10.000, dibayar dari kas'."
+    },
+    {
+     "ikon": "buku_catatan",
+     "nama": "Buku kas",
+     "petunjuk": "Di buku kas tidak ada catatan pembelian sapu sama sekali."
+    },
+    {
+     "ikon": "kantong_uang",
+     "nama": "Kotak kas",
+     "biasa": "Kotak kas terkunci dan tidak rusak."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "bu_tagih",
+     "kata": "Kas kurang? Wah, aku tidak tahu. Oh iya, kemarin aku belanja beberapa barang..."
+    },
+    {
+     "id": "tata",
+     "kata": "Aku sudah hitung tiga kali. Kurangnya tepat Rp10.000."
+    },
+    {
+     "id": "dodo",
+     "kata": "Aku tidak pernah pegang uang kas!"
+    },
+    {
+     "id": "pak_irit",
+     "kata": "Aku bahkan menambah uang kas minggu lalu."
+    }
+   ],
+   "pelaku": "bu_tagih",
+   "minimal": 3,
+   "penjelasan": "Bu Tagih memakai uang kas untuk membeli sapu Rp10.000, tetapi lupa mencatatnya di buku kas. Struk dan sapunya buktinya. Ini pelajaran penting: setiap pengeluaran harus dicatat!"
+  },
+  {
+   "judul": "Misteri Barang-Barang Hilang",
+   "bos": true,
+   "cerita": "Hari ini banyak barang kecil menghilang: pita merah, kertas kado, lilin, dan balon.\nPak RT bingung, tapi semua warga terlihat senyum-senyum. Apa yang sebenarnya terjadi?",
+   "tkp": [
+    {
+     "ikon": "kalender",
+     "nama": "Kalender dapur",
+     "petunjuk": "Tanggal hari ini dilingkari dengan tulisan kecil: 'Ultah Pak RT 🎂'."
+    },
+    {
+     "ikon": "pesta",
+     "nama": "Gudang",
+     "petunjuk": "Di gudang tersembunyi balon, pita, dan kertas kado yang ditata rapi."
+    },
+    {
+     "ikon": "kue_tart",
+     "nama": "Kulkas",
+     "petunjuk": "Ada kue tart berbentuk ikan dengan tulisan 'Selamat Ulang Tahun'."
+    },
+    {
+     "ikon": "catatan",
+     "nama": "Grup pesan kos",
+     "petunjuk": "Di HP yang tertinggal di meja terlihat pesan: 'Jangan sampai Pak RT tahu! Semua kumpul jam 7.'"
+    },
+    {
+     "ikon": "pot",
+     "nama": "Pot bunga",
+     "biasa": "Pot bunganya baru disiram."
+    }
+   ],
+   "saksi": [
+    {
+     "id": "dodo",
+     "kata": "Hehe... aku tidak tahu apa-apa. Sungguh."
+    },
+    {
+     "id": "pipit",
+     "kata": "Rahasia! Eh, maksudku, tidak ada rahasia!"
+    },
+    {
+     "id": "bu_sigap",
+     "kata": "Aku sibuk memasak sesuatu yang spesial. Jangan ke dapur, ya!"
+    },
+    {
+     "id": "bu_tagih",
+     "kata": "Pak RT duduk saja dulu di teras, ya."
+    }
+   ],
+   "pelaku": "semua",
+   "bolehSemua": true,
+   "minimal": 3,
+   "penjelasan": "Kalender, gudang penuh hiasan, kue tart berbentuk ikan, dan pesan rahasia: semua warga diam-diam menyiapkan kejutan ulang tahun untuk Pak RT! Selamat ulang tahun, Pak RT! 🎉",
+   "bantuan": "Perhatikan kalender dan pesan di HP. Mungkin pelakunya lebih dari satu orang…"
+  }
+ ],
+ "musim": "Musim 1 · 10 kasus"
+}

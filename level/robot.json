@@ -1,0 +1,144 @@
+{
+ "level": [
+  {
+   "judul": "Langkah pertama",
+   "peta": [
+    ">..F"
+   ],
+   "maks": 5,
+   "par": 3,
+   "pesan": "Maju tiga kali sampai ke ikan!"
+  },
+  {
+   "judul": "Ambil bintang",
+   "peta": [
+    ">.*.F"
+   ],
+   "maks": 6,
+   "par": 4
+  },
+  {
+   "judul": "Belokan",
+   "peta": [
+    ">..#",
+    "##.#",
+    "##.F"
+   ],
+   "maks": 9,
+   "par": 7,
+   "pesan": "Kanan = putar badan ke kanan, lalu maju."
+  },
+  {
+   "judul": "Ke atas",
+   "peta": [
+    "#F##",
+    "#.##",
+    "#..<"
+   ],
+   "maks": 7,
+   "par": 5,
+   "pesan": "Robot menghadap kiri. Perhatikan arah panahnya!"
+  },
+  {
+   "judul": "Bos: Ular tangga",
+   "bos": true,
+   "peta": [
+    ">....",
+    "####.",
+    "F...*"
+   ],
+   "maks": 14,
+   "par": 12
+  },
+  {
+   "judul": "Ulangi!",
+   "peta": [
+    ">.......F"
+   ],
+   "maks": 5,
+   "par": 3,
+   "blok": [
+    "F",
+    "L",
+    "R",
+    "(4",
+    "(2"
+   ],
+   "pesan": "Pakai 🔁 Ulangi supaya programnya pendek!"
+  },
+  {
+   "judul": "Barisan bintang",
+   "peta": [
+    ">*.*.*F"
+   ],
+   "maks": 5,
+   "par": 3,
+   "blok": [
+    "F",
+    "L",
+    "R",
+    "(2",
+    "(3"
+   ]
+  },
+  {
+   "judul": "Tangga",
+   "peta": [
+    ">.####",
+    "#..###",
+    "##..##",
+    "###..#",
+    "####.F"
+   ],
+   "maks": 9,
+   "par": 6,
+   "blok": [
+    "F",
+    "L",
+    "R",
+    "(2",
+    "(3",
+    "(4"
+   ],
+   "pesan": "Polanya berulang: kanan, maju, kiri, maju…"
+  },
+  {
+   "judul": "Huruf U",
+   "peta": [
+    ">...#",
+    "###.#",
+    "F.*.#"
+   ],
+   "maks": 12,
+   "par": 8,
+   "blok": [
+    "F",
+    "L",
+    "R",
+    "(2",
+    "(3"
+   ]
+  },
+  {
+   "judul": "Bos: Zig-zag",
+   "bos": true,
+   "peta": [
+    ">....",
+    "####.",
+    ".....",
+    ".####",
+    "*...F"
+   ],
+   "maks": 20,
+   "par": 14,
+   "blok": [
+    "F",
+    "L",
+    "R",
+    "(2",
+    "(3",
+    "(4"
+   ]
+  }
+ ]
+}

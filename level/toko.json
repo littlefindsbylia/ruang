@@ -1,0 +1,179 @@
+{
+ "barang": [
+  {
+   "id": "balap_biru",
+   "nama": "Mobil biru",
+   "game": "balap",
+   "warna": "#3B82F6",
+   "harga": 40
+  },
+  {
+   "id": "balap_kuning",
+   "nama": "Mobil kuning",
+   "game": "balap",
+   "warna": "#FACC15",
+   "harga": 60
+  },
+  {
+   "id": "balap_hijau",
+   "nama": "Mobil hijau",
+   "game": "balap",
+   "warna": "#22C55E",
+   "harga": 80
+  },
+  {
+   "id": "balap_ungu",
+   "nama": "Mobil ungu",
+   "game": "balap",
+   "warna": "#A855F7",
+   "harga": 120
+  },
+  {
+   "id": "balap_emas",
+   "nama": "Mobil emas",
+   "game": "balap",
+   "warna": "#D4A017",
+   "harga": 300
+  },
+  {
+   "id": "balap_nitro",
+   "nama": "Turbo awal",
+   "game": "balap",
+   "ikon": "bintang_kilau",
+   "harga": 150
+  },
+  {
+   "id": "butik_jaket",
+   "nama": "Jaket",
+   "game": "butik",
+   "ikon": "mantel",
+   "harga": 40
+  },
+  {
+   "id": "butik_sweter",
+   "nama": "Sweter",
+   "game": "butik",
+   "ikon": "syal",
+   "harga": 40
+  },
+  {
+   "id": "butik_gaun",
+   "nama": "Gaun",
+   "game": "butik",
+   "ikon": "gaun",
+   "harga": 60
+  },
+  {
+   "id": "butik_rok_panjang",
+   "nama": "Rok panjang",
+   "game": "butik",
+   "ikon": "gaun",
+   "harga": 50
+  },
+  {
+   "id": "butik_bot",
+   "nama": "Sepatu bot",
+   "game": "butik",
+   "ikon": "sepatu_bot",
+   "harga": 40
+  },
+  {
+   "id": "butik_motif_garis",
+   "nama": "Motif garis",
+   "game": "butik",
+   "ikon": "kilau",
+   "harga": 30
+  },
+  {
+   "id": "butik_motif_titik",
+   "nama": "Motif polkadot",
+   "game": "butik",
+   "ikon": "kilau",
+   "harga": 40
+  },
+  {
+   "id": "butik_motif_kotak",
+   "nama": "Motif kotak",
+   "game": "butik",
+   "ikon": "kilau",
+   "harga": 40
+  },
+  {
+   "id": "butik_payung",
+   "nama": "Payung",
+   "game": "butik",
+   "ikon": "payung",
+   "harga": 40
+  },
+  {
+   "id": "butik_tas",
+   "nama": "Tas pesta",
+   "game": "butik",
+   "ikon": "tas_tangan",
+   "harga": 60
+  },
+  {
+   "id": "butik_mahkota",
+   "nama": "Mahkota",
+   "game": "butik",
+   "ikon": "mahkota",
+   "harga": 120
+  },
+  {
+   "id": "komik_latar_malam",
+   "nama": "Latar malam",
+   "game": "komik",
+   "warna": "#312E81",
+   "harga": 30
+  },
+  {
+   "id": "komik_latar_pantai",
+   "nama": "Latar pantai",
+   "game": "komik",
+   "warna": "#7DD3FC",
+   "harga": 30
+  },
+  {
+   "id": "komik_latar_kos",
+   "nama": "Latar halaman kos",
+   "game": "komik",
+   "ikon": "aset/dunia/latar_kos.webp",
+   "harga": 80
+  },
+  {
+   "id": "komik_warga",
+   "nama": "Warga Kos Tanggal Tua",
+   "game": "komik",
+   "ikon": "aset/warga/dodo.webp",
+   "harga": 100
+  },
+  {
+   "id": "komik_pose",
+   "nama": "Pose Pak RT",
+   "game": "komik",
+   "ikon": "aset/pakrt/senang.webp",
+   "harga": 80
+  },
+  {
+   "id": "kafe_sabar",
+   "nama": "Kursi empuk (pelanggan lebih sabar)",
+   "game": "kafe",
+   "ikon": "sofa",
+   "harga": 100
+  },
+  {
+   "id": "kafe_tip",
+   "nama": "Hiasan kafe (tip lebih besar)",
+   "game": "kafe",
+   "ikon": "bunga",
+   "harga": 150
+  },
+  {
+   "id": "kafe_kursi",
+   "nama": "Meja tambahan",
+   "game": "kafe",
+   "ikon": "kursi",
+   "harga": 200
+  }
+ ]
+}

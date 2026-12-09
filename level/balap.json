@@ -1,0 +1,180 @@
+{
+ "level": [
+  {
+   "judul": "Gang depan kos",
+   "tema": "kampung",
+   "jarak": 2200,
+   "kecepatan": 260,
+   "kepadatan": 0.22,
+   "lajur": 3,
+   "target": [
+    10,
+    12,
+    16
+   ],
+   "rintangan": [
+    "kerucut"
+   ]
+  },
+  {
+   "judul": "Jalan kampung",
+   "tema": "kampung",
+   "jarak": 2800,
+   "kecepatan": 290,
+   "kepadatan": 0.3,
+   "lajur": 3,
+   "target": [
+    11,
+    13,
+    18
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak"
+   ]
+  },
+  {
+   "judul": "Becek habis hujan",
+   "tema": "kampung",
+   "jarak": 3000,
+   "kecepatan": 300,
+   "kepadatan": 0.32,
+   "lajur": 3,
+   "target": [
+    12,
+    14,
+    19
+   ],
+   "rintangan": [
+    "ombak",
+    "kerucut",
+    "ombak"
+   ]
+  },
+  {
+   "judul": "Pinggir pantai",
+   "tema": "pantai",
+   "jarak": 3400,
+   "kecepatan": 320,
+   "kepadatan": 0.34,
+   "lajur": 3,
+   "target": [
+    12.5,
+    15,
+    20
+   ],
+   "rintangan": [
+    "kotak",
+    "ombak"
+   ]
+  },
+  {
+   "judul": "Bos: Balap 17-an",
+   "bos": true,
+   "tema": "kampung",
+   "jarak": 4200,
+   "kecepatan": 340,
+   "kepadatan": 0.4,
+   "lajur": 3,
+   "target": [
+    14.5,
+    17,
+    23
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak",
+    "ombak"
+   ]
+  },
+  {
+   "judul": "Jalan kota",
+   "tema": "kota",
+   "jarak": 4000,
+   "kecepatan": 360,
+   "kepadatan": 0.36,
+   "lajur": 4,
+   "target": [
+    13,
+    15.5,
+    21
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak"
+   ]
+  },
+  {
+   "judul": "Pantai berangin",
+   "tema": "pantai",
+   "jarak": 4400,
+   "kecepatan": 370,
+   "kepadatan": 0.4,
+   "lajur": 4,
+   "target": [
+    14,
+    17,
+    22
+   ],
+   "rintangan": [
+    "ombak",
+    "kotak",
+    "kerucut"
+   ]
+  },
+  {
+   "judul": "Malam berbintang",
+   "tema": "malam",
+   "jarak": 4600,
+   "kecepatan": 380,
+   "kepadatan": 0.42,
+   "lajur": 4,
+   "target": [
+    14.5,
+    17.5,
+    23
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak"
+   ]
+  },
+  {
+   "judul": "Kota sibuk",
+   "tema": "kota",
+   "jarak": 5000,
+   "kecepatan": 400,
+   "kepadatan": 0.46,
+   "lajur": 4,
+   "target": [
+    15,
+    18,
+    24
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak",
+    "ombak"
+   ]
+  },
+  {
+   "judul": "Bos: Grand Prix Kos",
+   "bos": true,
+   "tema": "malam",
+   "jarak": 6000,
+   "kecepatan": 430,
+   "kepadatan": 0.5,
+   "lajur": 4,
+   "target": [
+    17,
+    20.5,
+    27
+   ],
+   "rintangan": [
+    "kerucut",
+    "kotak",
+    "ombak"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "level": [
+  {
+   "judul": "Main ke pantai",
+   "tag": "pantai",
+   "ket": "Pakai baju yang nyaman dan cocok untuk pantai."
+  },
+  {
+   "judul": "Hari pertama sekolah",
+   "tag": "sekolah",
+   "ket": "Rapi dan siap belajar."
+  },
+  {
+   "judul": "Lari pagi",
+   "tag": "olahraga",
+   "ket": "Pakaian yang enak untuk bergerak."
+  },
+  {
+   "judul": "Musim hujan",
+   "tag": "hujan",
+   "ket": "Jangan sampai basah kuyup!"
+  },
+  {
+   "judul": "Bos: Pesta ulang tahun",
+   "tag": "pesta",
+   "ket": "Tampil meriah di pesta.",
+   "bos": true
+  },
+  {
+   "judul": "Liburan ke puncak",
+   "tag": "dingin",
+   "ket": "Di puncak udaranya dingin sekali."
+  },
+  {
+   "judul": "Pantai bertema merah",
+   "tag": "pantai",
+   "ket": "Ke pantai dengan gaya.",
+   "warna": {
+    "nama": "merah",
+    "hex": "#EF4444"
+   }
+  },
+  {
+   "judul": "Upacara 17-an",
+   "tag": "formal",
+   "ket": "Acara resmi, harus rapi.",
+   "warna": {
+    "nama": "putih",
+    "hex": "#F5F5F4"
+   }
+  },
+  {
+   "judul": "Pesta piama? Bukan, pesta biru!",
+   "tag": "pesta",
+   "ket": "Pesta dengan tema biru.",
+   "warna": {
+    "nama": "biru",
+    "hex": "#3B82F6"
+   }
+  },
+  {
+   "judul": "Bos: Peragaan busana kos",
+   "tag": "formal",
+   "ket": "Tampil paling anggun di depan juri.",
+   "warna": {
+    "nama": "ungu",
+    "hex": "#A855F7"
+   },
+   "bos": true
+  }
+ ]
+}

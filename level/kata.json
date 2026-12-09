@@ -1,0 +1,158 @@
+{
+ "level": [
+  {
+   "judul": "Kata 1",
+   "kata": "BUKU",
+   "petunjuk": "dibaca"
+  },
+  {
+   "judul": "Kata 2",
+   "kata": "MEJA",
+   "petunjuk": "perabot"
+  },
+  {
+   "judul": "Kata 3",
+   "kata": "BOLA",
+   "petunjuk": "mainan"
+  },
+  {
+   "judul": "Kata 4",
+   "kata": "ROTI",
+   "petunjuk": "makanan"
+  },
+  {
+   "judul": "Kata 5",
+   "kata": "SAPI",
+   "petunjuk": "hewan"
+  },
+  {
+   "judul": "Bos: kata 6",
+   "kata": "TOPI",
+   "bos": true
+  },
+  {
+   "judul": "Kata 7",
+   "kata": "RUMAH",
+   "petunjuk": "tempat tinggal"
+  },
+  {
+   "judul": "Kata 8",
+   "kata": "PINTU",
+   "petunjuk": "bagian rumah"
+  },
+  {
+   "judul": "Kata 9",
+   "kata": "KAPAL"
+  },
+  {
+   "judul": "Kata 10",
+   "kata": "BULAN"
+  },
+  {
+   "judul": "Bos: kata 11",
+   "kata": "HUJAN",
+   "bos": true
+  },
+  {
+   "judul": "Kata 12",
+   "kata": "KUCING"
+  },
+  {
+   "judul": "Kata 13",
+   "kata": "SEPEDA"
+  },
+  {
+   "judul": "Kata 14",
+   "kata": "PAYUNG"
+  },
+  {
+   "judul": "Kata 15",
+   "kata": "PISANG"
+  },
+  {
+   "judul": "Bos: kata 16",
+   "kata": "KERTAS",
+   "bos": true
+  }
+ ],
+ "harian": [
+  "RUMAH",
+  "PINTU",
+  "KAPAL",
+  "GAJAH",
+  "MERAH",
+  "HIJAU",
+  "PUTIH",
+  "HITAM",
+  "BUNGA",
+  "JERUK",
+  "TOMAT",
+  "BULAN",
+  "HUJAN",
+  "PANAS",
+  "SIANG",
+  "MALAM",
+  "KURSI",
+  "LAMPU",
+  "SABUN",
+  "KUNCI",
+  "BEBEK",
+  "TELUR",
+  "NANAS",
+  "PASAR",
+  "SEHAT",
+  "PANDA",
+  "KOTAK",
+  "BADAI",
+  "ANGIN",
+  "TANAH",
+  "LEBAH",
+  "DAPUR",
+  "GURU",
+  "SUSU",
+  "KAKI",
+  "MATA",
+  "GIGI",
+  "DAUN",
+  "LAUT",
+  "BUAH",
+  "JARI",
+  "ATAP",
+  "KOPI",
+  "BAJU",
+  "NASI",
+  "KUCING",
+  "SEPEDA",
+  "PIRING",
+  "HANDUK",
+  "KERTAS",
+  "PAYUNG",
+  "PISANG",
+  "KELAPA",
+  "KAMERA",
+  "KANCIL",
+  "SENDOK",
+  "KOMPOR",
+  "SAMPAH",
+  "LEMARI",
+  "BANTAL",
+  "TANGGA",
+  "GELANG",
+  "CERMIN",
+  "SELAI",
+  "GULA",
+  "KACA",
+  "PENA",
+  "KAIN",
+  "SAWAH",
+  "SUNGAI",
+  "GUNUNG",
+  "PANTAI",
+  "PULAU",
+  "KOTA",
+  "DESA",
+  "JALAN",
+  "PAGAR",
+  "TAMAN"
+ ]
+}
